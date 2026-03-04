@@ -15,6 +15,6 @@ public class Correntista {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private long id;
 
-    @Column
+    @Column(nullable = false) // Cria uma constraint/restrição no banco de dados
     private String nome;
 }
