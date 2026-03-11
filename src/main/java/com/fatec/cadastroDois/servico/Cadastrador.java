@@ -2,7 +2,8 @@ package com.fatec.cadastroDois.servico;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
-import com.fatec.cadastroDois.modelo.Correntista;
+
+import com.fatec.cadastroDois.modelo.entidade.Correntista;
 import com.fatec.cadastroDois.repositorio.Correntistas;
 
 @Service

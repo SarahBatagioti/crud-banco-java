@@ -1,4 +1,4 @@
-package com.fatec.cadastroDois.modelo;
+package com.fatec.cadastroDois.modelo.entidade;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
